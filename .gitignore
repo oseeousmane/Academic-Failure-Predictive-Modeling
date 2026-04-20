@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files (large CSVs — keep only sampled/processed ones intentionally)
+# Uncomment to exclude large raw datasets:
+# *.csv
+
+# Model files (large binaries — tracked via Git LFS if needed)
+# *.pkl
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs & outputs
+*.log
+*.tmp
+
+# Secrets & env config
+.env
+*.env
+secrets.yaml
